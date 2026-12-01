@@ -13,6 +13,7 @@ export type TPokemonPageData = {
   weight: number | null;
 
   types: string[];
+  typesRelations: Record<string, number>;
 
   stats: TPokemonStats;
 
@@ -36,4 +37,10 @@ export type TPokemonStats = {
   'special-attack': number;
   'special-defense': number;
   speed: number;
+};
+
+export type TTypeRelations = {
+  doubleDamage: string[];
+  halfDamage: string[];
+  noDamage: string[];
 };
